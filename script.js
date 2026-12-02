@@ -1,0 +1,1 @@
+$(function(){ $("#registrationForm").on("submit",function(e){ const phone=$("#phone").val(); if(!/^[0-9]{10}$/.test(phone)){e.preventDefault();$("#message").text("Please enter a valid 10-digit phone number.");} }); });

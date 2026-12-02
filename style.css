@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#edf3f8;color:#253044}header{text-align:center;background:#244b68;color:white;padding:25px}
+main{max-width:650px;margin:28px auto;background:white;padding:28px;border-radius:12px;box-shadow:0 4px 16px #0001}
+label{display:block;font-weight:bold;margin:12px 0 6px}input,select,textarea{width:100%;padding:11px;border:1px solid #c8d2df;border-radius:6px;font:inherit}
+.radio{display:flex;gap:18px;flex-wrap:wrap}.radio label{font-weight:normal}.radio input{width:auto}
+button{margin-top:20px;background:#244b68;color:white;border:0;padding:12px 20px;border-radius:6px;cursor:pointer;font-size:1rem}button:hover{background:#17364d}
+footer{text-align:center;padding:20px;color:#586b7b}@media(max-width:600px){main{margin:12px;padding:18px}}
+\n.result table{width:100%;border-collapse:collapse}.result th{width:35%}.success{color:#176c3a;font-weight:bold;margin-top:18px}\n

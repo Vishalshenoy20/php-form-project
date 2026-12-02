@@ -1,0 +1,1 @@
+This project uses jQuery for client-side submit handling. The CDN script tag has been included in script.js instructions below. See README for setup.
